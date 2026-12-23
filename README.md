@@ -11,6 +11,10 @@ A personal reference library for planning organic syntheses. Use the tables to f
 | [Compounds](sheets/Compounds.csv) | Structures, compound classes, scaffolds, functional groups and stereochemistry |
 | [Sources](sheets/Sources.csv) | File names, citations, identifiers and any gaps in the available material |
 
+## Literature
+
+[Berger et al. (2026), dithia[7]helicenes and diindenoperylenes](sources/S001/) includes the route map, 19 chemical operations, two chiral separations, structure data and a check on the reported yield of compound 5. [DOI 10.1039/D5QO01701G](https://doi.org/10.1039/D5QO01701G)
+
 ## Find a precedent
 
 1. Search **Compounds** for a scaffold or functional group. Take the compound ID to **Steps** and look for it under input IDs or product ID.
